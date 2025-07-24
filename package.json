@@ -1,0 +1,64 @@
+{
+  "name": "yijing-bazi-mcp",
+  "version": "1.0.1",
+  "description": "易经八字分析 MCP 服务器 - 提供传统命理分析和易经卦象解读的AI工具",
+  "main": "src/index.js",
+  "bin": {
+    "yijing-bazi-mcp": "src/index.js"
+  },
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node --test test/**/*.test.js",
+    "test:mcp": "node test-mcp.js",
+    "test:simple": "node simple-test.js",
+    "lint": "eslint src/**/*.js",
+    "format": "prettier --write src/**/*.js"
+  },
+  "keywords": [
+    "mcp",
+    "yijing",
+    "bazi",
+    "易经",
+    "八字",
+    "命理",
+    "占卜",
+    "ai",
+    "chinese-culture",
+    "divination",
+    "fortune-telling",
+    "astrology"
+  ],
+  "author": "魔塔社区贡献者",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.5.0",
+    "lunar-javascript": "^1.6.12",
+    "moment-timezone": "^0.5.43",
+    "mathjs": "^12.2.1",
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "helmet": "^7.1.0",
+    "dotenv": "^16.3.1",
+    "joi": "^17.11.0",
+    "winston": "^3.11.0"
+  },
+  "devDependencies": {
+    "eslint": "^8.55.0",
+    "prettier": "^3.1.0",
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "homepage": "https://github.com/your-username/yijing-bazi-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/promptx/yijing-bazi-mcp-server.git"
+  },
+  "bugs": {
+    "url": "https://github.com/promptx/yijing-bazi-mcp-server/issues"
+  },
+  "homepage": "https://github.com/promptx/yijing-bazi-mcp-server#readme"
+}

@@ -1,0 +1,51 @@
+{
+  "version": "2.0.0",
+  "source": "project",
+  "metadata": {
+    "version": "2.0.0",
+    "description": "project 级资源注册表",
+    "createdAt": "2025-07-23T10:55:28.991Z",
+    "updatedAt": "2025-07-23T10:55:28.997Z",
+    "resourceCount": 2
+  },
+  "resources": [
+    {
+      "id": "xiaohongshu-content-creation",
+      "source": "project",
+      "protocol": "execution",
+      "name": "Xiaohongshu Content Creation 执行模式",
+      "description": "执行模式，定义具体的行为模式",
+      "reference": "@project://.promptx/resource/role/xiaohongshu-learning-master/execution/xiaohongshu-content-creation.execution.md",
+      "metadata": {
+        "createdAt": "2025-07-23T10:55:28.994Z",
+        "updatedAt": "2025-07-23T10:55:28.994Z",
+        "scannedAt": "2025-07-23T10:55:28.994Z",
+        "path": "role/xiaohongshu-learning-master/execution/xiaohongshu-content-creation.execution.md"
+      }
+    },
+    {
+      "id": "xiaohongshu-learning-master",
+      "source": "project",
+      "protocol": "role",
+      "name": "Xiaohongshu Learning Master 角色",
+      "description": "专业角色，提供特定领域的专业能力",
+      "reference": "@project://.promptx/resource/role/xiaohongshu-learning-master/xiaohongshu-learning-master.role.md",
+      "metadata": {
+        "createdAt": "2025-07-23T10:55:28.997Z",
+        "updatedAt": "2025-07-23T10:55:28.997Z",
+        "scannedAt": "2025-07-23T10:55:28.997Z",
+        "path": "role/xiaohongshu-learning-master/xiaohongshu-learning-master.role.md"
+      }
+    }
+  ],
+  "stats": {
+    "totalResources": 2,
+    "byProtocol": {
+      "execution": 1,
+      "role": 1
+    },
+    "bySource": {
+      "project": 2
+    }
+  }
+}
