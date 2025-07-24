@@ -55,10 +55,10 @@
   "homepage": "https://github.com/your-username/yijing-bazi-mcp",
   "repository": {
     "type": "git",
-    "url": "https://github.com/promptx/yijing-bazi-mcp-server.git"
+    "url": "https://github.com/SiwuXue/yijing-bazi-mcp-server.git"
   },
   "bugs": {
-    "url": "https://github.com/promptx/yijing-bazi-mcp-server/issues"
+    "url": "https://github.com/SiwuXue/yijing-bazi-mcp-server/issues"
   },
-  "homepage": "https://github.com/promptx/yijing-bazi-mcp-server#readme"
+  "homepage": "https://github.com/SiwuXue/yijing-bazi-mcp-server#readme"
 }
