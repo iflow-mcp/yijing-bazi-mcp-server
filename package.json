@@ -1,5 +1,5 @@
 {
-  "name": "yijing-bazi-mcp",
+  "name": "@iflow-mcp/yijing-bazi-mcp-server",
   "version": "1.0.1",
   "description": "易经八字分析 MCP 服务器 - 提供传统命理分析和易经卦象解读的AI工具",
   "main": "src/index.js",
